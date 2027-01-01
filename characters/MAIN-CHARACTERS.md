@@ -30,7 +30,7 @@ Status: DONE = variation sheet generated; QUEUED = next batches.
 24. Kaikeyi — DONE (45)
 25. Manthara — DONE (46)
 26. Vishvamitra — DONE (47)
-27. Agastya — sage / giving divine bow / Aditya Hridayam counsel — QUEUED
-28. Shabari — old devotee / tasting berries / waiting at ashram — QUEUED
-29. Surpanakha — forest temptress form / rakshasi form / nose cut / fleeing to Khara — QUEUED
-30. Marich — golden deer / rakshasa form / dying Ram voice — QUEUED
+27. Agastya — DONE (48)
+28. Shabari — DONE (49)
+29. Surpanakha — DONE (50)
+30. Marich — BLOCKED by image safety check 2027-01-01, needs Alex-approved reworded request
