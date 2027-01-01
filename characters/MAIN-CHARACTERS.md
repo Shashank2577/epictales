@@ -26,10 +26,10 @@ Status: DONE = variation sheet generated; QUEUED = next batches.
 20. Neel — DONE (41)
 21. Bharat — DONE (42)
 22. Shatrughan — DONE (43)
-23. Dasharath — Ayodhya king / boons to Kaikeyi / grief death — QUEUED
-24. Kaikeyi — queen / kop bhavan anger / remorse — QUEUED
-25. Manthara — hunchback maid / poisoning Kaikeyi mind — QUEUED
-26. Vishvamitra — sage / taking Ram-Lakshman / Tadaka vadha / teaching astras — QUEUED
+23. Dasharath — DONE (44)
+24. Kaikeyi — DONE (45)
+25. Manthara — DONE (46)
+26. Vishvamitra — DONE (47)
 27. Agastya — sage / giving divine bow / Aditya Hridayam counsel — QUEUED
 28. Shabari — old devotee / tasting berries / waiting at ashram — QUEUED
 29. Surpanakha — forest temptress form / rakshasi form / nose cut / fleeing to Khara — QUEUED
