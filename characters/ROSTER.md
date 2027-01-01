@@ -57,3 +57,13 @@ waterfall terraces, serpent-arch gateway, swan-lake causeway, moat/ramparts.
 Note: reel DhR5VrHyDkI (Hanuman in Ravana's court) is a repost by
 @epic_sanatan_tales (17 followers), not @epicsanatantales; its Hanuman/
 armored-soldier designs are not counted as this account's roster.
+31. Hanuman — no dedicated reel on @epicsanatantales found; design built from the praying-vanara frames (DhU2LcasOAI) and dark-furred vanara in Kishkindha reels: dreadlocks, rudraksha, white/red tilak, worn red dhoti — preview done (21), identity inference flagged.
+
+## Main-character variations (same character, different place/attire)
+Traced: Lanka court king (tusked, feast) = Ravan single-headed form;
+Dashanan = Ravan ten-headed form; garlanded cream-dhoti palace Ravan and
+burning silhouette also seen in Dashanan reels.
+- Ravan variations (22): Dashanan / court king / garlanded palace / burning silhouette
+- Hanuman variations (23): praying river / Kishkindha warrior / Lanka court messenger (tail-seat) / ocean leap
+- Sita variations (24): Lanka gold brocade / forest orange / Ashok Vatika white captive / Ayodhya royal red-gold
+- Ram variations (25): forest exile / Kishkindha alliance / ocean shore / Ayodhya royal
