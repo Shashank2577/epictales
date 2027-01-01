@@ -41,3 +41,19 @@ light. Not polished, not shiny gold.
 24. Ritual platform attendants — in frame 15, preview done
 
 Total distinct designs identified: 24+, plus army/crowd variants.
+
+## Batch 2 — more Lanka/Kishkindha reels (inspected 2027-01-01)
+Sources: DhLEECwhBqd (Kishkindha, 20 Dec), DhPBRTExrHZ (Lanka Part 1),
+DhQYDf_hQYn (Lanka Part 2), DgubhDmhW85 (Dashanan Part 2, 9 Dec),
+DgaI_hkukoR (Dashanan Part 1, 1 Dec). Lanka Parts 1-2 are city/location
+reels with no distinct characters; new locations: ridge-city on Trikuta,
+waterfall terraces, serpent-arch gateway, swan-lake causeway, moat/ramparts.
+25. Dashanan — ten-headed, many-armed Ravana, gem-set gold cuirass — preview done (17)
+26. Sita — gold brocade, maang tikka, jhumkas, tearful — preview done (18)
+27. White-haired acrobat vanara — lean, maroon loincloth, cliff leaper — preview done (19)
+28. Pale climbing-party vanaras — variant, in DhLEECwhBqd
+29. Tattooed rakshasa prince — preview done (20)
+30. Pale red-caped crowned king — preview done (20)
+Note: reel DhR5VrHyDkI (Hanuman in Ravana's court) is a repost by
+@epic_sanatan_tales (17 followers), not @epicsanatantales; its Hanuman/
+armored-soldier designs are not counted as this account's roster.
