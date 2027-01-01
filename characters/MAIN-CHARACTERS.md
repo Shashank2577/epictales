@@ -14,10 +14,10 @@ Status: DONE = variation sheet generated; QUEUED = next batches.
 8. Angad — DONE (32)
 9. Jambavan — counsel / ocean-shore reminder / battle rock / farewell embrace — DONE (29)
 10. Kesari — DONE (33)
-11. Anjana — mother, forest / blessing child Hanuman / prayer — QUEUED
-12. Tara (Bali wife) — queen / widow grief / counsel to Sugriv — QUEUED
-13. Mandodari — Lanka queen / pleading with Ravan / widow lament — QUEUED
-14. Vibhishan — Lanka court / leaving Lanka / surrender to Ram / crowned king — QUEUED
+11. Anjana — DONE (34)
+12. Tara (Bali wife) — DONE (35)
+13. Mandodari — DONE (36)
+14. Vibhishan — DONE (37)
 15. Indrajit/Meghnad — Nikumbhila ritual / Brahmastra on Hanuman / Lakshman battle / death — QUEUED
 16. Kumbhkaran — sleeping giant / waking feast / battle / fall — QUEUED
 17. Jatayu — forest elder vulture / fighting Ravan in sky / dying in Ram arms — QUEUED
