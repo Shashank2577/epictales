@@ -19,7 +19,7 @@ Status: DONE = variation sheet generated; QUEUED = next batches.
 13. Mandodari — DONE (36)
 14. Vibhishan — DONE (37)
 15. Indrajit/Meghnad — DONE (38)
-16. Kumbhkaran — BLOCKED by image safety check 2027-01-01, needs Alex-approved reworded request
+16. Kumbhkaran — DONE (55)
 17. Jatayu — DONE (39)
 18. Sampati — BLOCKED by image safety check 2027-01-01, needs Alex-approved reworded request
 19. Nal — DONE (40)
@@ -33,4 +33,20 @@ Status: DONE = variation sheet generated; QUEUED = next batches.
 27. Agastya — DONE (48)
 28. Shabari — DONE (49)
 29. Surpanakha — DONE (50)
-30. Marich — BLOCKED by image safety check 2027-01-01, needs Alex-approved reworded request
+30. Marich — BLOCKED again on retry 2027-01-01
+
+## Lanka / Asura side (added 2027-01-01)
+Done earlier: Ravan (26), Mandodari (36), Vibhishan (37), Indrajit (38),
+Surpanakha (50), tusked court king, Nishachara ascetics/warriors,
+bull-skull + snake-coiled warriors, colossal rakshasa, tattooed prince,
+pale red-caped king, feast courtiers, court women/dancers.
+- Prahast, Lanka commander-in-chief — DONE (51)
+- Atikaya, giant son of Ravan — DONE (52)
+- Khara + Dushan, Janasthan brothers — DONE (53)
+- Ahiravan, Patal Lok king — DONE (54)
+Asura batch done 2027-01-01: Kumbhkaran (55), Akshay Kumar (56),
+Jambumali (57), Nikumbh (58), Kumbh (59), Trishira (60),
+Devantak+Narantak (61), Mahodar+Mahaparshva (62), Akampan (63),
+Virupaksha (64), Yupaksha+Durmukha (65), Vajradamshtra (66),
+Subahu (67), Simhika (68), Lanka Devi (69), Mairavan (70).
+Blocked by image safety check: Marich (twice), Tadaka. Sampati also blocked earlier.
