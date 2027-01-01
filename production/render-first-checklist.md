@@ -1,8 +1,10 @@
-# Render-First Checklist & Approval Gates
-- [ ] Gate 0: Alex approves this bible (sheets, shot list, Hindi lines, prompts)
-- [ ] Gate 1a: Character sheets approved (Hanuman/Ravan exist; others if needed)
-- [ ] Gate 1b: Location sheets approved (Lanka court night priority)
-- [ ] Gate 1c: One keyframe still per shot approved (faces/hands/costumes checked)
-- [ ] Gate 2: Animatic with temp Hindi voices/music/subtitles approved by Alex
-- [ ] Gate 3: Animation budget agreed; animate shot-by-shot; review each take
-- [ ] Gate 4: Grade/sound/title/QA; Alex approves final before sharing anywhere
+# Render-First Checklist
+
+- [ ] Script locked (Hindi; separate narrator; Hanuman only his dialogues, never narration)
+- [ ] Character reference stills approved by Alex
+- [ ] Location wide stills approved
+- [ ] Keyframe still for every shot approved (cheap preview: stills + script + voice test)
+- [ ] Alex explicitly approves spending video-generation limit, with clip count stated
+- [ ] Short clips generated from approved stills only, one beat each
+- [ ] Grade, titles, subtitles, sound mix
+- [ ] Alex approves final before any sharing/pushing
