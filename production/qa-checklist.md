@@ -1,0 +1,12 @@
+# QA Checklist
+- [ ] Hindi only; narrator/Hanuman/Ravan speaker separation verified by ear
+- [ ] Hanuman never narrates; dialogue lines match approved Devanagari exactly
+- [ ] Subtitles correct Devanagari, readable, not covering faces
+- [ ] Faces/costumes consistent with locked sheets in every shot
+- [ ] Hands, tails, crowns, jewellery checked frame-by-frame for deformities
+- [ ] Ravan has ten heads; only central mouth lip-syncs dialogue
+- [ ] Lighting/palette consistent (Lanka blue-orange); grade unified
+- [ ] Scripture-respectful portrayal; Sita referenced reverently, not in court
+- [ ] No copied @epicsanatantales media; no watermark/logo/English text artefacts
+- [ ] Title card spelling जय श्री राम verified; audio mix ducks under dialogue
+- [ ] Alex final approval before sharing with Shashank or anywhere else
