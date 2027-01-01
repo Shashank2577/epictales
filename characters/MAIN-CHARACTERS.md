@@ -5,15 +5,15 @@ blue-grey light, tilak/rudraksha/ash, tarnished ornaments, haze.
 Status: DONE = variation sheet generated; QUEUED = next batches.
 
 1. Ram — exile / Kishkindha alliance / ocean shore / Ayodhya royal — DONE (25)
-2. Lakshman — forest guard / Surpanakha confrontation / Indrajit battle / wounded by shakti — QUEUED
+2. Lakshman — DONE (30)
 3. Sita — Lanka gold / forest orange / Ashok Vatika white / Ayodhya royal — DONE (24)
 4. Hanuman — praying / giant Lanka-burning / tiny Ashok Vatika / mountain-carrying flight — DONE (27); also court messenger (23)
 5. Ravan — Dashanan / court king / garlanded palace / war armor — DONE v2 identity-locked (26)
 6. Sugriv — throne / Rishyamuk exile / Bali duel / army leader — DONE (28)
-7. Bali — Kishkindha king / duel / dying counsel to Ram / Tara farewell — QUEUED
-8. Angad — crown prince / Lanka envoy stepping on Ravan court / battle / grief — QUEUED
+7. Bali — DONE (31)
+8. Angad — DONE (32)
 9. Jambavan — counsel / ocean-shore reminder / battle rock / farewell embrace — DONE (29)
-10. Kesari (Hanuman father) — Kishkindha elder warrior / with Anjana / battle / blessing Hanuman — QUEUED
+10. Kesari — DONE (33)
 11. Anjana — mother, forest / blessing child Hanuman / prayer — QUEUED
 12. Tara (Bali wife) — queen / widow grief / counsel to Sugriv — QUEUED
 13. Mandodari — Lanka queen / pleading with Ravan / widow lament — QUEUED
