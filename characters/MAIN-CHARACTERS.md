@@ -18,14 +18,14 @@ Status: DONE = variation sheet generated; QUEUED = next batches.
 12. Tara (Bali wife) — DONE (35)
 13. Mandodari — DONE (36)
 14. Vibhishan — DONE (37)
-15. Indrajit/Meghnad — Nikumbhila ritual / Brahmastra on Hanuman / Lakshman battle / death — QUEUED
-16. Kumbhkaran — sleeping giant / waking feast / battle / fall — QUEUED
-17. Jatayu — forest elder vulture / fighting Ravan in sky / dying in Ram arms — QUEUED
-18. Sampati — wingless elder on cliff / revealing Sita location / wings regrown — QUEUED
-19. Nal — vanara engineer / building Ram Setu / battle — QUEUED
-20. Neel — vanara commander / fire-like warrior / battle — QUEUED
-21. Bharat — Ayodhya prince / refusing throne / paduka procession / Nandigram ascetic — QUEUED
-22. Shatrughan — with Bharat / Lavanasur battle / royal — QUEUED
+15. Indrajit/Meghnad — DONE (38)
+16. Kumbhkaran — BLOCKED by image safety check 2027-01-01, needs Alex-approved reworded request
+17. Jatayu — DONE (39)
+18. Sampati — BLOCKED by image safety check 2027-01-01, needs Alex-approved reworded request
+19. Nal — DONE (40)
+20. Neel — DONE (41)
+21. Bharat — DONE (42)
+22. Shatrughan — DONE (43)
 23. Dasharath — Ayodhya king / boons to Kaikeyi / grief death — QUEUED
 24. Kaikeyi — queen / kop bhavan anger / remorse — QUEUED
 25. Manthara — hunchback maid / poisoning Kaikeyi mind — QUEUED
