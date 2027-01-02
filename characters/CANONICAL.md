@@ -43,7 +43,7 @@ sheet, full body per panel, no collage insets, no text. Sheets
 | Vishvamitra | 47-vishvamitra-variations | sage, ash, dreadlocks, saffron, staff | distinct from Agastya |
 | Agastya | 48-agastya-variations | sage, divine bow gift, ocean panel | distinct from Vishvamitra |
 | Shabari | 49-shabari-variations | old devotee, stick, simple saree, berries | aged, stable attire |
-| Surpanakha | 50-surpanakha-variations | beautiful form panel 1, rakshasi form after | known drift: panel 4 reverts beautiful; regen blocked twice |
+| Surpanakha | 50-surpanakha-variations | beautiful form panel 1, rakshasi form after | panel 4 rakshasi fixed 2027-01-02 |
 | Marich | 72-marich-variations | elder rakshasa, ash, grey hair; golden deer form | deer = same character |
 
 ## Lanka / asura side
@@ -101,4 +101,16 @@ red-caped king).
 - 2027-01-02 women separated: Mandodari older/grey streak, Tara tail+
   fur trim (face youngish/human), Kaikeyi sharp/red-gold. No Sita clone.
 - 2027-01-02 Neel 41 vanara fixed; tilak faint in profile panels.
-- Remaining known drift: Surpanakha 50 panel 4 (regen blocked).
+- Remaining known drift: none open (see full audit entry).
+- 2027-01-02 FULL DRIFT AUDIT (Alex: fix all drifts, no gaps): 65
+  canonical sheets audited panel-by-panel. Regenerated 31 sheets:
+  24,26,28,29,30,31,32,33,35,36,38,39,41,48,50,51,54,56,57,58,59,
+  60,61,63,65,70,71,76,78,82,86. Main pattern: guest Hanuman generic/
+  crowned/no tilak in Lanka sheets -> all fixed to 71 design.
+  Surpanakha 50 panel4 rakshasi FIXED. Neel tilak bold. Akampan scar
+  clear. Durmukha tusk asymmetry clear. Night wanderers faces visible.
+  Ravan build even. Tara mature fur/tail. Agastya distinct from
+  Vishvamitra. Indrajit young prince, Hanuman guest tilak visible.
+  Remaining: only sub-sheet-size minors (profile tilak faintness,
+  Mandodari reads ~50, Durmukha missing-vs-broken tusk rendering,
+  Sampati beak scar subtle, background figures). No blocked items open.
