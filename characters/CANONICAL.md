@@ -124,3 +124,10 @@ durmukha now individual. Duplicates/superseded/paired originals (28:
 01-23, 27, 53, 61, 62, 65) moved to assets/archive-superseded/ locally
 and EXCLUDED from zip/Drive package. Ravan appears once (sheet 26
 face), Hanuman once (71), Sita once (24).
+
+## Google Drive folder (real-time viewing)
+- Folder: https://drive.google.com/drive/folders/1yl7BtZNEbT1Pj2lSHKgQO0pdls_bvjgy
+- Character sheets: https://drive.google.com/drive/folders/1ncZms0bY5Hn7SA9-Eh7AzjIcF3W0boYX
+- Sync rule: future sheet/doc changes sync to this Drive folder file-by-file
+  (replace content via files update keeping ID/link; new files upload to
+  matching subfolder). Zip is backup only. IDs in ../drive-folder.json.

@@ -34,3 +34,7 @@ A scene-accurate production reference built **only** from the five @epicsanatant
 
 ## Approval gate
 **Nothing is generated, pushed to GitHub, or shared with anyone until Alex approves.** This package is text-only by design (render-first, limit-conscious). Any future reel: Hindi, a separate narrator, Hanuman speaks only his own dialogues and never narrates, and a cheap preview is approved before generation limit is spent.
+
+## Google Drive
+Working folder synced for real-time viewing:
+https://drive.google.com/drive/folders/1yl7BtZNEbT1Pj2lSHKgQO0pdls_bvjgy
