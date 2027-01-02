@@ -67,3 +67,9 @@ burning silhouette also seen in Dashanan reels.
 - Hanuman variations (23): praying river / Kishkindha warrior / Lanka court messenger (tail-seat) / ocean leap
 - Sita variations (24): Lanka gold brocade / forest orange / Ashok Vatika white captive / Ayodhya royal red-gold
 - Ram variations (25): forest exile / Kishkindha alliance / ocean shore / Ayodhya royal
+
+## Consistency fix pass 2027-01-02
+See characters/CANONICAL.md for the one canonical sheet per character.
+Collage sheets 01-20 superseded by clean 4-panel v2 sheets 75-89
+(04=praying/Hanuman source -> 71, 05 -> 25/30, 07/17 -> 26, 18 -> 24).
+Commanders/women/Neel differentiated in place (57,63,64,65,66,35,36,45,41).
