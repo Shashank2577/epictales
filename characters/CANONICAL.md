@@ -114,3 +114,13 @@ red-caped king).
   Remaining: only sub-sheet-size minors (profile tilak faintness,
   Mandodari reads ~50, Durmukha missing-vs-broken tusk rendering,
   Sampati beak scar subtle, background figures). No blocked items open.
+
+## Canonical folder (2027-01-02 cleanup)
+Delivered package contains ONLY assets/canonical-sheets/: 54 individual
+character sheets (one per character, named ravan.webp, hanuman.webp,
+sita.webp etc.) + groups/ 15 group/type sheets. Paired sheets split:
+khara, dushan, devantak, narantak, mahodar, mahaparshva, yupaksha,
+durmukha now individual. Duplicates/superseded/paired originals (28:
+01-23, 27, 53, 61, 62, 65) moved to assets/archive-superseded/ locally
+and EXCLUDED from zip/Drive package. Ravan appears once (sheet 26
+face), Hanuman once (71), Sita once (24).
